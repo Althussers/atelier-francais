@@ -1,0 +1,384 @@
+@import '@fontsource-variable/cormorant-garamond';
+@import '@fontsource-variable/cormorant-garamond/wght-italic.css';
+:root {
+  --bg: #f8f7f2;
+  --surface: #fffefa;
+  --ink: #1b352e;
+  --muted: #606b66;
+  --green: #185540;
+  --soft: #e7efe7;
+  --line: #e5e4db;
+  --gold: #906125;
+  --danger: #a23e2d;
+  --serif:
+    'Cormorant Garamond Variable', Georgia, 'Noto Serif CJK SC', 'Songti SC', 'STSong', serif;
+  --sans:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei',
+    'Noto Sans CJK SC', sans-serif;
+  --radius: 18px;
+  --shadow: 0 3px 10px #1b352e04;
+  --sidebar: clamp(216px, 17.4vw, 274px);
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #12221d;
+  --surface: #1c2e28;
+  --ink: #f4efdf;
+  --muted: #b1beb7;
+  --green: #a1d3ba;
+  --soft: #2a4639;
+  --line: #354940;
+  --gold: #eac089;
+  --danger: #ffb6a7;
+  --shadow: none;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.65 var(--sans);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+html {
+  scroll-padding-top: 20px;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote {
+  margin: 0;
+}
+h1,
+h2 {
+  font-family: var(--serif);
+  line-height: 1.38;
+  letter-spacing: 0.01em;
+}
+h1 {
+  font-size: 34px;
+}
+h2 {
+  font-size: 24px;
+}
+h3 {
+  font-size: 18px;
+}
+a,
+button {
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+  text-decoration: none;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+  min-width: 0;
+}
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+summary,
+button,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.48;
+}
+input,
+select,
+textarea {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 10px 13px;
+  border-radius: 9px;
+  font-size: 16px;
+}
+textarea {
+  display: block;
+  resize: vertical;
+  width: 100%;
+}
+input[type='checkbox'],
+input[type='radio'],
+progress {
+  accent-color: var(--green);
+}
+progress {
+  max-width: 50%;
+  height: 8px;
+}
+:focus-visible {
+  outline: 3px solid #cf9c49;
+  outline-offset: 3px;
+}
+summary {
+  font-weight: 600;
+  color: var(--green);
+}
+svg {
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+svg.lucide {
+  stroke-width: 1.7;
+}
+img {
+  max-width: 100%;
+}
+small,
+.small {
+  font-size: 13px;
+}
+main {
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 0 64px;
+  overflow-wrap: anywhere;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+.row,
+.between,
+.btn,
+.icon-btn,
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.between {
+  justify-content: space-between;
+}
+.grid2,
+.grid3 {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.grid3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.btn,
+.icon-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 10px;
+  transition:
+    background-color 0.17s,
+    color 0.17s;
+}
+.btn {
+  padding: 10px 18px;
+  border: 1px solid var(--line);
+  color: var(--green);
+  background: var(--surface);
+  font-weight: 550;
+  min-height: 44px;
+}
+.btn.small {
+  padding: 6px 12px;
+  min-height: 34px;
+}
+.icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+.btn:hover:not(:disabled),
+.icon-btn:hover {
+  background: var(--soft);
+  border-color: var(--green);
+}
+.btn.primary {
+  background: #175440;
+  color: white;
+  border-color: transparent;
+}
+.btn.primary:hover:not(:disabled) {
+  background: #267559;
+}
+:root[data-theme='dark'] .btn.primary {
+  background: #306e54;
+}
+.muted {
+  color: var(--muted);
+}
+.tag {
+  display: inline-flex;
+  font-size: 12px;
+  letter-spacing: 0.025em;
+  color: var(--green);
+  background: var(--soft);
+  padding: 4px 10px;
+  border-radius: 7px;
+  font-weight: 600;
+}
+.eyebrow {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--gold);
+}
+.fr {
+  font-family: var(--serif);
+  font-size: 1.35em;
+  font-weight: 550;
+  line-height: 1.45;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.accents {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 9px;
+}
+.accents button {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  min-width: 33px;
+  min-height: 36px;
+  font-size: 17px;
+}
+.options {
+  display: grid;
+  gap: 10px;
+}
+.options button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 10px;
+}
+.options button span {
+  color: var(--muted);
+  font-size: 13px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+.options button[aria-pressed='true'],
+.options button:hover,
+.accents button:hover {
+  background: var(--soft);
+  border-color: var(--green);
+}
+.options button[aria-pressed='true'] span {
+  background: var(--green);
+  color: var(--surface);
+}
+.feedback {
+  padding: 18px;
+  border-radius: 12px;
+  background: var(--soft);
+  gap: 7px;
+}
+.feedback.miss {
+  background: color-mix(in srgb, var(--danger) 7%, var(--surface));
+}
+.miss strong {
+  color: var(--danger);
+}
+@media (max-width: 760px) {
+  .grid2,
+  .grid3 {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: 18px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  h2 {
+    font-size: 21px;
+  }
+  h3 {
+    font-size: 17px;
+  }
+  .btn {
+    padding: 10px 14px;
+  }
+  .stack {
+    gap: 15px;
+  }
+}
+@media print {
+  .no-print,
+  aside,
+  nav,
+  header,
+  .icon-btn,
+  .btn {
+    display: none !important;
+  }
+  body {
+    color: black;
+    background: white;
+    font-size: 12pt;
+  }
+  .workspace {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .card {
+    box-shadow: none;
+    border: 0;
+    padding: 10px;
+    break-inside: avoid;
+  }
+  .question input {
+    border: 0;
+    border-bottom: 1px solid grey;
+  }
+  .question .options {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}

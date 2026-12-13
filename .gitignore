@@ -1,0 +1,17 @@
+node_modules/
+dist/
+attachments/
+scratch/
+shared/
+library-files/
+.env*
+test-results/
+playwright-report/
+*.log
+generated_images/
+
+# Never publish personal exports or local prompts
+atelier-*.json
+*.webm
+*.m4a
+/AGENTS.md

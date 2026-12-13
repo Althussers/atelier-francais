@@ -1,0 +1,497 @@
+.classroom {
+  max-width: 1000px;
+  margin-inline: auto;
+}
+.classroom :where(article, header, section, label, .row, .between) {
+  min-width: 0;
+}
+.classroom :where(select, label > input:not([type='radio'], [type='checkbox'])) {
+  width: 100%;
+  display: block;
+}
+.classroom label > :is(select, input, textarea) {
+  margin-top: 6px;
+}
+.classroom :is(ol, ul) {
+  line-height: 2;
+  padding-inline-start: 1.5em;
+  margin-block: 0.25em;
+}
+.classroom li::marker {
+  color: var(--gold);
+}
+.classroom .eyebrow + h1 {
+  margin-top: 4px;
+}
+.classroom details[open] > .cl-sum {
+  margin-bottom: 14px;
+}
+.cl-sum,
+.cl-open-point {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+}
+.cl-sum::-webkit-details-marker {
+  display: none;
+}
+details[open] > .cl-sum > svg {
+  transform: rotate(180deg);
+}
+.cl-expand {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.cl-small {
+  font-size: 13px;
+}
+.cl-levels,
+.cl-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  background: var(--surface);
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  padding: 5px;
+}
+.cl-levels a,
+.cl-steps button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 3px;
+  border-radius: 10px;
+  color: var(--muted);
+  font-weight: 550;
+  font-size: 14px;
+}
+.cl-levels b {
+  font: 700 24px/1.15 var(--serif);
+}
+.cl-levels a:hover,
+.cl-steps button:hover {
+  background: var(--bg);
+}
+.cl-levels a[aria-current],
+.cl-steps button[aria-current] {
+  color: var(--green);
+  background: var(--soft);
+}
+.cl-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px 40px;
+  background: var(--soft);
+  border-radius: var(--radius);
+  padding: 26px 32px;
+}
+.cl-banner > div:first-child {
+  flex: 1;
+}
+.cl-banner h2 {
+  margin-top: 4px;
+}
+.cl-banner p {
+  margin-top: 7px;
+  line-height: 1.85;
+}
+.cl-banner :is(b, a, svg) {
+  color: var(--green);
+}
+.cl-banner a:hover {
+  text-decoration: underline;
+}
+.cl-banner hr {
+  margin-block: 18px;
+  border: 0;
+  border-top: 1px solid color-mix(in srgb, var(--green) 16%, transparent);
+}
+.cl-count {
+  min-width: 142px;
+  display: grid;
+  gap: 5px;
+  color: var(--green);
+  font-size: 13px;
+}
+.cl-count strong {
+  font: 700 42px/1 var(--serif);
+}
+.cl-count small {
+  font-size: 24px;
+}
+.cl-count progress {
+  max-width: 100%;
+  width: 100%;
+}
+.card.cl-index {
+  padding: 0;
+}
+.cl-entry {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 26px;
+}
+.cl-entry:first-child {
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.cl-entry:last-child {
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+.cl-entry:not(:last-child),
+.cl-example:not(:last-child) {
+  border-bottom: 1px solid var(--line);
+}
+.cl-entry:hover {
+  background: color-mix(in srgb, var(--soft) 40%, var(--surface));
+}
+.cl-number {
+  display: grid;
+  place-content: center;
+  font: 600 30px/1 var(--serif);
+  color: var(--green);
+  min-width: 42px;
+}
+.cl-entry [lang='fr'] {
+  font: italic 600 20px/1.35 var(--serif);
+  color: var(--muted);
+}
+.cl-status {
+  justify-content: flex-end;
+  font-size: 13px;
+}
+.cl-status .row {
+  gap: 6px;
+}
+.cl-syllabus {
+  columns: 2;
+  column-gap: 3em;
+}
+.cl-syllabus li {
+  break-inside: avoid;
+}
+.cl-lesson {
+  max-width: 860px;
+  margin-inline: auto;
+}
+.cl-lesson h1 {
+  margin-top: 8px;
+}
+.cl-lesson header > .fr {
+  font-style: italic;
+  font-size: 25px;
+}
+.cl-steps span {
+  font: 600 19px/1 var(--serif);
+}
+.cl-lesson section > div.stack > p,
+.cl-knowledge p {
+  line-height: 1.9;
+}
+.cl-lesson .card:has(> .no-print:only-child) {
+  padding: 12px 18px;
+}
+.cl-num {
+  font: 600 25px/1 var(--serif);
+  color: var(--gold);
+  margin-inline-end: 12px;
+}
+.cl-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.cl-scroll table {
+  border-collapse: collapse;
+  min-width: 100%;
+  text-align: left;
+}
+.cl-scroll th {
+  font-weight: 600;
+  color: var(--green);
+  background: var(--soft);
+}
+.cl-scroll :is(th, td) {
+  min-width: 6em;
+  padding: 10px 16px;
+  overflow-wrap: normal;
+}
+.cl-scroll :is(th, td):first-child {
+  font-weight: 600;
+  min-width: 5em;
+}
+.cl-scroll tr + tr td {
+  border-top: 1px solid var(--line);
+}
+.cl-scroll td {
+  font-feature-settings: 'tnum';
+}
+.cl-tips {
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 16px 18px;
+  line-height: 1.85;
+}
+.cl-tips strong {
+  margin-right: 10px;
+  color: var(--green);
+}
+.cl-tips > p + p {
+  margin-top: 10px;
+}
+.cl-tips > p:nth-child(2) strong {
+  color: var(--gold);
+}
+.cl-example {
+  padding-block: 12px;
+}
+.cl-example .muted {
+  font-size: 14px;
+}
+.cl-words {
+  gap: 10px;
+}
+.cl-word {
+  padding: 10px 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.cl-word p,
+.cl-word .muted {
+  font-size: 13px;
+}
+.cl-word b {
+  color: var(--green);
+  font-weight: 700;
+}
+.cl-search {
+  position: relative;
+  flex: 1;
+  min-width: min(240px, 100%) !important;
+}
+.cl-search svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: var(--muted);
+}
+.classroom .cl-search input {
+  padding-left: 42px;
+  margin: 0;
+}
+.cl-open-point h3 {
+  margin-top: 5px;
+}
+.cl-open-point:hover h3 {
+  color: var(--green);
+  text-decoration: underline;
+}
+.cl-knowledge.card {
+  padding: 18px 22px;
+}
+.cl-text {
+  padding: clamp(20px, 4vw, 48px);
+}
+.cl-text > header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.cl-text h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 600;
+  margin-block: 10px;
+}
+.cl-text [aria-pressed='true']:is(.btn, .cl-token) {
+  background: var(--soft);
+  color: var(--green);
+}
+.cl-sentence {
+  display: flex;
+  gap: 14px;
+  align-items: start;
+  padding-block: 6px;
+}
+.cl-sentence [lang='fr'] {
+  font: 550 clamp(22px, 2.25vw, 29px)/1.6 var(--serif);
+}
+.cl-sentence .muted {
+  margin-block: 4px;
+}
+.cl-token {
+  text-align: start;
+  display: inline;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.cl-token.defined {
+  text-decoration: underline dotted var(--gold) 1px;
+  text-underline-offset: 0.2em;
+}
+.cl-token.focus,
+.cl-token:hover {
+  color: var(--green);
+  background: var(--soft);
+}
+.cl-token.focus {
+  box-shadow: 0 2px 0 var(--green);
+}
+@media (max-width: 1050px) {
+  .cl-levels a {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+@media (max-width: 760px) {
+  .cl-banner {
+    padding: 20px;
+    gap: 18px;
+    display: block;
+  }
+  .cl-count {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .cl-count progress {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+  }
+  .cl-count strong {
+    font-size: 28px;
+  }
+  .cl-count small {
+    font-size: 18px;
+  }
+  .cl-entry {
+    padding: 14px;
+    gap: 10px;
+  }
+  .cl-status {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .cl-entry h3 {
+    font-size: 16px;
+  }
+  .cl-entry [lang='fr'] {
+    font-size: 17px;
+  }
+  .cl-number {
+    font-size: 24px;
+    min-width: 24px;
+  }
+  .cl-syllabus {
+    columns: 1;
+  }
+  .cl-levels a,
+  .cl-steps button {
+    font-size: 12px;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 0;
+  }
+  .cl-steps span {
+    font-size: 18px;
+  }
+  .cl-knowledge.card {
+    padding: 15px;
+  }
+  .cl-scroll :is(th, td) {
+    padding: 8px;
+  }
+  .cl-tips {
+    padding: 12px;
+  }
+  .cl-scroll {
+    font-size: 14px;
+  }
+  .cl-sentence {
+    gap: 4px;
+  }
+  .cl-num {
+    margin-inline-end: 6px;
+    font-size: 21px;
+  }
+}
+@media (max-width: 490px) {
+  .cl-levels span {
+    display: none;
+  }
+  .cl-steps {
+    padding: 3px;
+  }
+  .cl-entry > svg {
+    display: none;
+  }
+  .cl-lesson footer .btn {
+    font-size: 14px;
+    padding: 8px 10px;
+    gap: 5px;
+  }
+  .cl-sentence > .af-speaker {
+    max-width: 42px;
+  }
+  .cl-steps button {
+    font-size: clamp(10px, 2.9vw, 12px);
+  }
+  .cl-lesson .cl-word {
+    gap: 8px;
+  }
+}
+.cl-alphabet {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+.cl-alphabet button {
+  display: grid;
+  place-items: center;
+  padding: 9px 2px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  transition: background 0.18s;
+}
+.cl-alphabet b {
+  font: 700 30px/1.2 var(--serif);
+  color: var(--green);
+}
+.cl-alphabet span {
+  color: var(--muted);
+  font-size: 14px;
+}
+.cl-alphabet button:is(:hover, [aria-pressed='true']) {
+  background: var(--soft);
+  border-color: var(--green);
+}
+.cl-alphabet + .row input {
+  flex: 1 1 160px;
+}
+.cl-grapheme {
+  background: var(--soft);
+  color: var(--green);
+  border-bottom: 2px solid var(--green);
+}
+@media (max-width: 660px) {
+  .cl-alphabet {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .cl-alphabet b {
+    font-size: 26px;
+  }
+  .cl-alphabet span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 365px) {
+  .cl-alphabet {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

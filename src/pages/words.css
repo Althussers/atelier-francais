@@ -1,0 +1,223 @@
+.lex label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 14px;
+  min-width: 0;
+}
+.lex label input,
+.lex label select {
+  color: var(--ink);
+}
+.lex summary {
+  width: fit-content;
+}
+.lex summary + * {
+  margin-top: 14px;
+}
+.lex [role='alert'] {
+  color: var(--danger);
+}
+.lex-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.lex-tabs a {
+  padding: 10px 14px;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+}
+.lex-tabs a[aria-current='page'],
+.lex-tabs a:hover {
+  color: var(--green);
+  border-bottom-color: var(--green);
+}
+.lex-filters {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.lex-filters label {
+  flex: 1 1 130px;
+}
+.lex-filters label:nth-child(2) {
+  flex: 1.5 1 190px;
+}
+.lex-filters label:nth-child(4) {
+  flex: 0.7 1 82px;
+}
+.lex-search {
+  position: relative;
+}
+.lex-search input {
+  padding-left: 42px;
+  width: 100%;
+}
+.lex-search svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+}
+.lex-transfer {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.lex-transfer p,
+.lex-transfer .row {
+  margin-bottom: 12px;
+}
+.lex-preview {
+  max-height: 190px;
+  overflow: auto;
+}
+.lex-tint {
+  background: var(--soft);
+  padding: 18px;
+  border-radius: 12px;
+  white-space: pre-line;
+}
+.lex-tint h2 {
+  font-size: 28px;
+}
+.lex-text {
+  line-height: 1.85;
+}
+.lex-link {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lex-list.card {
+  padding-block: 4px;
+}
+.lex-entry + .lex-entry,
+.lex-conjugation + .lex-conjugation {
+  border-top: 1px solid var(--line);
+}
+.lex-row,
+.lex-conjugation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lex-row {
+  padding: 12px 0;
+}
+.lex-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: left;
+  align-items: center;
+  flex: 1;
+  gap: 12px;
+}
+.lex-head .fr {
+  font-weight: 650;
+  font-size: 24px;
+  color: var(--green);
+  margin-right: 7px;
+}
+.lex-head small {
+  display: block;
+}
+.lex-actions {
+  gap: 4px;
+}
+.lex-actions [aria-expanded='true'] {
+  transform: rotate(180deg);
+}
+.lex-detail {
+  background: var(--bg);
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  gap: 10px;
+}
+.lex-example {
+  border-left: 2px solid var(--gold);
+  padding-left: 16px;
+}
+.lex-more {
+  text-align: center;
+  margin-block: 16px;
+}
+.lex-line {
+  border-bottom: 1px solid var(--muted);
+  height: 26px;
+}
+.lex-conjugation button.fr {
+  text-align: left;
+  flex: 1;
+  padding: 11px 0;
+  font-size: 24px;
+}
+.lex-conjugation button b {
+  color: var(--green);
+}
+.lex-conjugation button[aria-pressed='true'] b {
+  color: var(--muted);
+}
+.lex label.lex-check {
+  flex-direction: row;
+  color: var(--ink);
+  cursor: pointer;
+}
+.lex label.lex-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--green);
+}
+@media (max-width: 760px) {
+  .lex-tabs {
+    gap: 0;
+    font-size: 14px;
+  }
+  .lex-tabs a {
+    padding: 8px;
+  }
+  .lex-filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .lex-filters select {
+    padding-inline: 8px;
+    width: 100%;
+  }
+  .lex-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+  .lex-head .fr {
+    font-size: 22px;
+  }
+  .lex-head .muted {
+    font-size: 13px;
+  }
+  .lex-actions {
+    gap: 0;
+  }
+  .lex-detail {
+    padding: 12px;
+  }
+  .lex-actions .icon-btn {
+    width: 34px;
+  }
+}
+@media print {
+  .lex .lex-sheet.card {
+    break-inside: auto;
+    display: block;
+  }
+  .lex .lex-sheet > div {
+    break-inside: avoid;
+    margin: 16px 0;
+  }
+}

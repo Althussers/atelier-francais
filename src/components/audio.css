@@ -1,0 +1,204 @@
+.af-speaker {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.af-speak {
+  display: inline-grid;
+  place-items: center;
+  color: var(--green);
+  background: var(--soft);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  transition: box-shadow 0.2s;
+}
+.af-speak:hover,
+.af-speak:focus-visible {
+  box-shadow: 0 0 0 2px var(--green);
+}
+.af-speak[aria-pressed='true'] {
+  background: var(--green);
+  color: var(--surface);
+}
+.af-recorder,
+.af-clip,
+.af-history {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+.af-recorder {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+}
+.af-recorder .af-stop {
+  color: var(--danger);
+  border-color: currentColor;
+}
+.af-recorder :is([role='timer'], small),
+.af-clip small {
+  font-variant-numeric: tabular-nums;
+}
+.af-voice-settings select {
+  max-width: 100%;
+  min-width: 0;
+  flex: 1 1 200px;
+}
+.af-voice-settings summary,
+.af-speech summary {
+  cursor: pointer;
+  color: var(--green);
+}
+.af-clip {
+  padding: 12px 0;
+  border-block-start: 1px solid var(--line);
+}
+.af-clip label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.af-clip audio {
+  width: 100%;
+  max-width: 100%;
+  height: 44px;
+}
+.af-clip .between {
+  gap: 4px;
+}
+.af-history {
+  padding: 10px 0;
+}
+.af-entry {
+  display: grid;
+  grid-template-columns: auto minmax(50px, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding-block: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  width: 100%;
+}
+.af-entry span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.af-entry small {
+  color: var(--muted);
+}
+.af-entry:hover span,
+.af-entry[aria-expanded='true'] {
+  color: var(--green);
+}
+:is(.af-clip, .af-voice-settings, .af-speaker, .af-history, .af-speech, .af-recorder)
+  [role='alert'] {
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.af-speech select,
+.af-speech section,
+.af-speech div,
+.af-speech form {
+  min-width: 0;
+  max-width: 100%;
+}
+.af-speech .af-toolbar label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 14px;
+  flex: 1 1 150px;
+}
+.af-speech .af-toolbar label:first-child {
+  flex: 2 1 200px;
+}
+.af-speech .af-listen {
+  border-radius: 14px;
+  background: var(--soft);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  flex-wrap: wrap;
+}
+.af-speech .af-listen .af-speaker button {
+  background: var(--green);
+  color: var(--surface);
+  min-height: 46px;
+  padding-inline: 18px;
+}
+.af-speech .af-listen select {
+  background: var(--surface);
+}
+.af-speech .af-listen label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.af-speech .af-line {
+  padding: 10px 14px;
+  border-left: 3px solid var(--gold);
+}
+.af-speech .af-line [lang='fr'] {
+  font-family: var(--serif);
+  font-size: clamp(25px, 3vw, 36px);
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+.af-speech .af-line p {
+  margin-block: 7px;
+  overflow-wrap: anywhere;
+}
+.af-speech .af-chip {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 5px 8px;
+  background: var(--soft);
+  border-radius: 6px;
+}
+.af-speech .af-change {
+  display: inline-block;
+  margin: 3px;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: var(--soft);
+  color: var(--danger);
+}
+@media (max-width: 600px) {
+  .af-speak {
+    width: 40px;
+    height: 40px;
+  }
+  .af-recorder {
+    padding: 12px;
+  }
+  .af-recorder .row {
+    gap: 8px;
+  }
+  .af-speech .af-listen {
+    gap: 12px;
+    padding: 14px;
+  }
+  .af-speech .af-listen .af-speaker {
+    width: 100%;
+  }
+  .af-speech .af-listen .af-speaker button {
+    flex: 1;
+  }
+  .af-speech .af-toolbar label {
+    flex-basis: 100%;
+  }
+}

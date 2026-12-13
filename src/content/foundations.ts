@@ -1,0 +1,982 @@
+import { lesson, choice, write } from './lessonBuilder'
+import type { Lesson } from '../types'
+export const foundations: Lesson[] = [
+  lesson({
+    id: 'a1-01',
+    title: '自我介绍与 être',
+    fr: 'Faire connaissance',
+    minutes: 35,
+    goal: '选择合适的称呼，用 être 介绍自己、同学的身份和国籍。',
+    recap: '试读 vous êtes。还记得 vous avez 中的 /z/ 吗？同样的联诵也会出现在这里。',
+    points: [
+      {
+        title: '主语代词与 être 的现在时',
+        rule: '法语陈述句通常把主语放在变位动词前。先判断谁在说、说的是谁，再选 être（是）的形式。熟人之间常用 tu，对不熟悉的成年人可用 vous。对多人也用 vous。',
+        table: [
+          ['人称', '单数', '复数'],
+          ['第一人称', 'je suis', 'nous sommes'],
+          ['第二人称', 'tu es', 'vous êtes'],
+          ['第三人称', 'il / elle / on est', 'ils / elles sont'],
+        ],
+        contrast:
+          'tu es 中的 es 和 il est 中的 est 常同读 /ɛ/，写法跟着主语变。on 在口语中常表示“我们”，动词依旧用 est。',
+        mistake:
+          '介绍一个人时不要照搬原形说 je être，也别丢掉主语只说 suis。vous êtes 的第一个 e 有长音符。',
+        examples: [
+          ['Je suis ici.', '我在这里。'],
+          ['Vous êtes de Paris ?', '您来自巴黎吗？'],
+          ['On est à Lyon.', '我们在里昂。'],
+        ],
+      },
+      {
+        title: '身份和国籍怎么说',
+        rule: '用 être 直接说明职业或学生身份时，未加修饰的职业、身份名词通常不带冠词。表示国籍的形容词随主语变性数，首字母小写。介绍姓名还可以用固定表达 Je m’appelle…。',
+        table: [
+          ['主语', '身份', '国籍'],
+          ['il', 'est étudiant', 'est chinois'],
+          ['elle', 'est étudiante', 'est chinoise'],
+          ['elles', 'sont étudiantes', 'sont chinoises'],
+        ],
+        contrast:
+          'Il est professeur. 说明职业。C’est un professeur. 用一个名词词组指认这个人，此处要有 un。',
+        mistake: 'chinois 作形容词时小写，作指人的国籍名词时写 un Chinois。chinoise 有 /z/ 音。',
+        examples: [
+          ['Je m’appelle Lin.', '我叫林。'],
+          ['Je suis étudiante.', '我是女大学生。'],
+          ['Elle est chinoise.', '她是中国人。'],
+        ],
+      },
+    ],
+    words: 'je vous être professeur étudiante chinois aussi ici',
+    dialogue: [
+      ['Bonjour, je m’appelle Lin. Vous êtes professeur ?', '您好，我叫林。您是老师吗？'],
+      ['Non, je suis étudiant. Et vous ?', '不，我是大学生。您呢？'],
+      ['Moi aussi ! Je suis étudiante en lettres.', '我也是！我学文学。'],
+    ],
+    readingTip:
+      '读 vous êtes /vu.zɛt/。再比较 étudiant /e.ty.djɑ̃/ 和 étudiante /e.ty.djɑ̃t/，注意阴性形式中出现的 /t/。',
+    practice: [
+      choice(
+        1,
+        '初次向一位老师确认身份。___ êtes professeur ?',
+        ['Tu', 'Vous', 'Nous'],
+        'Vous',
+        '对一位成年人表示礼貌可以用 vous，与 êtes 配套。',
+      ),
+      choice(
+        2,
+        '听介绍。说话人的身份是什么？',
+        ['老师', '女大学生', '医生'],
+        '女大学生',
+        'étudiante 是学生的阴性形式。',
+        { audio: 'Bonjour, je suis étudiante en lettres.' },
+      ),
+      write(
+        1,
+        '补全 Nous ___ à Paris.，只写 être 的形式。',
+        'sommes',
+        'nous 对应 sommes，注意两个 m。',
+      ),
+      write(
+        2,
+        '读人物卡片，用 Elle est 开头写出她的学生身份，不写姓名和专业。',
+        'Elle est étudiante',
+        '直接陈述身份不用冠词，elle 搭配 étudiante。',
+        'produce',
+        { context: 'Mei · étudiante en lettres · Lyon' },
+      ),
+    ],
+    output:
+      '设计一段课堂初见对话。用两句话介绍自己的姓名、身份，再用 vous 向老师提问。按你希望表达的身份选择词形。',
+    model: 'Bonjour ! Je m’appelle Mei. Je suis étudiante en lettres. Vous êtes professeur ici ?',
+    homework: [
+      write(
+        1,
+        '听写两个词，含主语和动词。',
+        'vous êtes',
+        'vous 后联诵 /z/，êtes 要写 ê 和词尾 s。',
+        'recall',
+        { audio: 'Vous êtes.' },
+      ),
+      write(
+        2,
+        '用 être 写出“他是大学生”，以 Il 开头，用 étudiant。',
+        'Il est étudiant',
+        'il 要搭配 est，直接陈述身份用裸名词。',
+        'produce',
+      ),
+      write(
+        1,
+        '把 Je suis ici. 改为以 Nous 开头，写全句。',
+        'Nous sommes ici',
+        '改主语时动词也要从 suis 改成 sommes。',
+        'transfer',
+      ),
+      write(
+        2,
+        '把 Il est chinois. 改为介绍两位中国女生，用 Elles 开头，写全句。',
+        'Elles sont chinoises',
+        '第三人称复数用 sont，阴性复数在 chinois 后加 es。',
+        'transfer',
+      ),
+    ],
+    summary: ['能从主语找出 être 的形式。', '会选择 tu、vous。', '用合适的阴阳性介绍身份。'],
+  }),
+  lesson({
+    id: 'a1-02',
+    title: '名词与冠词',
+    fr: 'Les objets de la classe',
+    minutes: 35,
+    goal: '介绍教室里的物品，再用合适的冠词指回前文提到的物品。',
+    recap:
+      '比较 Il est étudiant. 和 C’est un étudiant.。第二句里 un 跟名词一起出现。今天学习怎么选择这个小词。',
+    points: [
+      {
+        title: '第一次提到一个事物',
+        rule: '法语普通名词有固定的语法性别。介绍一个尚未指明的可数事物时用不定冠词，阳性单数 un，阴性单数 une，复数都用 des。名词复数一般加 -s。背名词时连着冠词一起念。',
+        table: [
+          ['名词', '单数', '复数'],
+          ['笔记本（阳）', 'un cahier', 'des cahiers'],
+          ['桌子（阴）', 'une table', 'des tables'],
+          ['椅子（阴）', 'une chaise', 'des chaises'],
+        ],
+        contrast: '有明确数量时可以直接说 deux cahiers。数量不明确时可说 des cahiers。',
+        mistake: '词尾 e 不能保证是阴性。表示书的 livre 是阳性，要记 un livre。',
+        examples: [
+          ['Il y a une table.', '有一张桌子。'],
+          ['Sur la table, il y a des livres.', '桌上有一些书。'],
+        ],
+      },
+      {
+        title: '双方都能确定所指时',
+        rule: '指已经提到、情境中明确或泛指一类的名词时，用定冠词。单数 le、la 在元音或哑音 h 前写成 l’。复数 les 保留原形，遇到元音开头的名词通常联诵。',
+        table: [
+          ['范围', '阳性', '阴性'],
+          ['单数', 'le livre', 'la chaise'],
+          ['元音前', 'l’ami', 'l’école'],
+          ['复数', 'les livres', 'les chaises'],
+        ],
+        contrast:
+          'un livre 是未指明的一本书，le livre 可以指刚才提到的那本。J’aime les livres. 表示喜欢书这一类事物。',
+        mistake: 'l’ 遮住了名词的性别。复习 l’école 时也要记 une école。不要把 les 缩写成 l’。',
+        examples: [
+          ['Voici un cahier. Le cahier est bleu.', '这是一本笔记本。这本笔记本是蓝色的。'],
+          ['Les livres sont ici.', '那些书在这里。'],
+        ],
+      },
+    ],
+    words: 'un une le la des cahier table chaise',
+    dialogue: [
+      ['Il y a une chaise ici ?', '这里有椅子吗？'],
+      ['Oui, près de la table.', '有，在桌子旁边。'],
+      ['La chaise est libre ?', '这把椅子空着吗？'],
+      ['Oui, bien sûr.', '当然了。'],
+    ],
+    readingTip:
+      '比较 un ami /œ̃.na.mi/、une amie /y.na.mi/ 和 les amis /le.za.mi/。别忘了最后一个词组的 /z/。',
+    practice: [
+      choice(
+        1,
+        '第一次介绍一把椅子。Voici ___ chaise.',
+        ['un', 'une', 'des'],
+        'une',
+        'chaise 是阴性单数。',
+      ),
+      choice(
+        2,
+        '听第二句。现在说的是哪件物品？',
+        ['刚提到的那本书', '另一本新书', '一张桌子'],
+        '刚提到的那本书',
+        '从 un livre 换成 le livre 表示回指。',
+        { audio: 'Voici un livre. Le livre est pour toi.' },
+      ),
+      write(
+        1,
+        '把 un cahier 改成不定复数，写整个词组。',
+        'des cahiers',
+        '冠词用 des，cahier 后加 -s。',
+      ),
+      write(
+        2,
+        '读短文。第二句指回第一句那张桌子，只写空缺冠词。',
+        'la',
+        'table 是阴性单数，前文提过，用 la。',
+        'produce',
+        { context: 'Il y a une table. ___ table est près de la porte.' },
+      ),
+    ],
+    output:
+      '想象一张书桌。用 Il y a 引出两件物品，再用定冠词指出其中一件的位置。检查冠词和名词的性数。',
+    model: 'Il y a un livre et une chaise. Le livre est sur la chaise.',
+    homework: [
+      write(
+        1,
+        '听写词组“几把椅子”，保留听不到的复数词尾。',
+        'des chaises',
+        'des 提示复数，chaise 要加 s。',
+        'recall',
+        { audio: 'Des chaises.' },
+      ),
+      write(
+        2,
+        '给 école 加单数定冠词，写出整个词组。',
+        'l’école',
+        'é 是元音，la 要省音为 l’。',
+        'produce',
+      ),
+      write(
+        1,
+        '用不定冠词写“一本书”，只写名词词组。',
+        'un livre',
+        'livre 表示书时是阳性。',
+        'produce',
+      ),
+      write(
+        2,
+        '把 Voici des cahiers. 中的名词词组改作下句主语，指回这些笔记本。___ sont ici. 只写主语。',
+        'Les cahiers',
+        '从介绍到回指，用 les 替换 des。',
+        'transfer',
+      ),
+    ],
+    summary: [
+      '首次介绍可数事物选 un、une、des。',
+      '按语境选择 le、la、l’、les。',
+      '复数词尾即使不读也要写。',
+    ],
+  }),
+  lesson({
+    id: 'a1-03',
+    title: 'avoir 与年龄',
+    fr: 'La famille et l’âge',
+    minutes: 35,
+    goal: '介绍家人和物品，询问年龄并听出回答中的数字。',
+    recap:
+      '说出 un livre 和 une chaise 的复数。把主语 je 放在 ai 前面时，仿照 l’ami 的省音试拼一下。',
+    points: [
+      {
+        title: 'avoir 表示拥有',
+        rule: 'avoir 后接名词词组，表示某人有某物或有某种关系。je 在 ai 前省音为 j’。换主语时先换动词，名词的性别由名词自身决定。',
+        table: [
+          ['人称', '单数', '复数'],
+          ['第一人称', 'j’ai', 'nous avons'],
+          ['第二人称', 'tu as', 'vous avez'],
+          ['第三人称', 'il / elle / on a', 'ils / elles ont'],
+        ],
+        contrast:
+          'Ils ont /il.zɔ̃/ 是“他们有”，Ils sont /il.sɔ̃/ 是“他们是”。前者是浊音 /z/，后者是清音 /s/。',
+        mistake: '在 Il a un vélo. 中，a 是动词，没有重音符号。à 带重音符号，常用来引出地点。',
+        examples: [
+          ['J’ai une sœur.', '我有一个姐妹。'],
+          ['Vous avez un stylo ?', '您有笔吗？'],
+          ['Ils ont une voiture.', '他们有一辆汽车。'],
+        ],
+      },
+      {
+        title: '用 avoir 说年龄',
+        rule: '年龄的句型是主语 + avoir + 数字 + an 或 ans。一岁用 un an，超过一岁时 an 通常加 s。询问年龄可用 Tu as quel âge ? 或较礼貌的 Vous avez quel âge ?',
+        table: [
+          ['年龄', '写法', '口头连接'],
+          ['1', 'un an', '/œ̃.nɑ̃/'],
+          ['2', 'deux ans', '/dø.zɑ̃/'],
+          ['20', 'vingt ans', '/vɛ̃.tɑ̃/'],
+        ],
+        contrast: '中文说“我二十岁”，法语按“我有二十年”的方式组织。说身份时用 Je suis étudiant.',
+        mistake: '不要把年龄写成 Je suis vingt ans.，也别在 vingt 后再加冠词。',
+        examples: [
+          ['Tu as quel âge ?', '你多大了？'],
+          ['J’ai vingt ans.', '我二十岁。'],
+          ['Mon frère a deux ans.', '我弟弟两岁。'],
+        ],
+      },
+    ],
+    words: 'avoir an frère sœur stylo vélo voiture vingt',
+    dialogue: [
+      ['Tu as un frère ?', '你有兄弟吗？'],
+      ['Oui, il a vingt ans.', '有，他二十岁。'],
+      ['Et toi, tu as quel âge ?', '那你呢，你多大了？'],
+      ['J’ai dix-huit ans.', '我十八岁。'],
+    ],
+    readingTip:
+      '交替读 ils ont 和 ils sont。把手指轻放在喉咙上，在 /z/ 上感受振动。再读 vingt ans，留意 /t/。',
+    practice: [
+      choice(
+        1,
+        '听句子，选出听到的句首。',
+        ['Ils sont', 'Ils ont', 'Il est'],
+        'Ils ont',
+        '/z/ 是 ils 的联诵音，后面是 ont。',
+        { audio: 'Ils ont un vélo.' },
+      ),
+      write(
+        2,
+        '用法语单词补全“她二十岁”。Elle a ___. 只写数字和年龄单位。',
+        'vingt ans',
+        'vingt 后用复数 ans。',
+      ),
+      choice(
+        2,
+        '读介绍。谁二十岁？',
+        ['Paul', 'Paul 的兄弟', 'Paul 的姐妹'],
+        'Paul 的姐妹',
+        'ma sœur 是我的姐妹，elle 指她。',
+        { context: 'Je m’appelle Paul. J’ai un frère et une sœur. Ma sœur, elle a vingt ans.' },
+      ),
+      write(
+        1,
+        '用 avoir 和 un stylo 写出“我有一支笔”。',
+        'J’ai un stylo',
+        'je 遇 ai 省音，stylo 是阳性单数。',
+        'produce',
+      ),
+    ],
+    output:
+      '给笔友介绍自己或一个虚构人物。说出年龄，再介绍一位亲属和一件物品。不要填写真实的私人资料。',
+    model: 'J’ai vingt ans. J’ai une sœur. Elle a un vélo.',
+    homework: [
+      write(
+        1,
+        '听写全句。主语是 nous。',
+        'Nous avons une voiture',
+        'nous 后联诵 /z/，动词写 avons。',
+        'recall',
+        { audio: 'Nous avons une voiture.' },
+      ),
+      write(
+        2,
+        '用 Il 和法语单词写出“他两岁”。',
+        'Il a deux ans',
+        'il 后用 a，deux ans 中的 x 联诵为 /z/。',
+        'produce',
+      ),
+      write(
+        1,
+        '把 Tu as un vélo. 改成对多人说，用 Vous 开头，物品数量不变。',
+        'Vous avez un vélo',
+        '换成 vous，动词变成 avez。',
+        'transfer',
+      ),
+      write(
+        2,
+        '把 J’ai vingt ans. 改成介绍两位二十岁的女生，主语用 Elles。',
+        'Elles ont vingt ans',
+        '年龄句也要按主语变位。elles 对应 ont。',
+        'transfer',
+      ),
+    ],
+    summary: [
+      '会用 j’ai 和 nous avons 等形式。',
+      '听清 ils ont 与 ils sont。',
+      '用 avoir 和数字说年龄。',
+    ],
+  }),
+  lesson({
+    id: 'a1-04',
+    title: '形容词的性数配合',
+    fr: 'Les couleurs de la maison',
+    minutes: 35,
+    goal: '描述房间和物品的颜色，检查形容词的位置与词尾。',
+    recap: '给 table、livre、chambre 分别加不定冠词，想一想哪些词需要阴性形式。chambre 是阴性。',
+    points: [
+      {
+        title: '让形容词跟着名词变化',
+        rule: '描述名词前，先找出名词是阴性还是阳性、单数还是复数。常见形容词由阳性单数加 -e 表示阴性，再加 -s 表示复数。形容词通过 être 描述主语时也要配合。',
+        table: [
+          ['阳单', '阴单', '阳复', '阴复'],
+          ['noir', 'noire', 'noirs', 'noires'],
+          ['vert', 'verte', 'verts', 'vertes'],
+          ['bleu', 'bleue', 'bleus', 'bleues'],
+          ['rouge', 'rouge', 'rouges', 'rouges'],
+          ['blanc', 'blanche', 'blancs', 'blanches'],
+        ],
+        contrast: 'noir 和 noire 都读 /nwaʁ/，vert 和 verte 却能听出结尾 /t/ 的不同。',
+        mistake:
+          'blanc 的阴性是 blanche。rouge 本身已有 e，阴性无需再加。部分颜色词有特殊规则，如 orange 通常不变。',
+        examples: [
+          ['La chambre est blanche.', '房间是白色的。'],
+          ['Les tables sont vertes.', '桌子是绿色的。'],
+        ],
+      },
+      {
+        title: '颜色放在名词之后',
+        rule: '直接用颜色修饰名词时通常放在后面。部分常用、简短的评价或大小形容词如 joli、petit、grand 常放在前面。一个词组里，两边的形容词都要和中心名词配合。',
+        table: [
+          ['冠词', '前置', '名词', '后置'],
+          ['une', 'jolie', 'maison', 'blanche'],
+          ['un', 'petit', 'livre', 'vert'],
+        ],
+        contrast: 'une jolie maison 是一个名词词组。La maison est jolie. 是完整的陈述句。',
+        mistake: '不要按中文顺序把“蓝色的椅子”直译成 une bleue chaise。通常说 une chaise bleue。',
+        examples: [
+          ['Une petite chambre bleue.', '一间蓝色的小房间。'],
+          ['J’ai un joli vélo noir.', '我有一辆漂亮的黑色自行车。'],
+        ],
+      },
+    ],
+    words: 'noir blanc rouge bleu vert joli maison chambre',
+    dialogue: [
+      ['Tu as une grande chambre ?', '你有一间大卧室吗？'],
+      ['Non, une petite chambre blanche.', '没有，是一间白色的小卧室。'],
+      ['Et les chaises ?', '椅子呢？'],
+      ['Elles sont rouges.', '是红色的。'],
+    ],
+    readingTip:
+      '交替读 blanc /blɑ̃/、blanche /blɑ̃ʃ/ 和 vert /vɛʁ/、verte /vɛʁt/。最后读 Les chaises sont rouges.，别把复数 s 读出来。',
+    practice: [
+      choice(
+        1,
+        '听到的房子是什么颜色？',
+        ['绿色', '白色', '蓝色'],
+        '白色',
+        'blanche 是 blanc 的阴性形式。',
+        { audio: 'La maison est blanche.' },
+      ),
+      write(
+        1,
+        '用 vert 的正确形式补全 Les chaises sont ___.',
+        'vertes',
+        'chaise 是阴性，les 表示复数，因此加 es。',
+      ),
+      choice(
+        2,
+        '读描述。哪件物品是黑色的？',
+        ['椅子', '桌子', '书'],
+        '桌子',
+        'noire 紧跟阴性名词 table。',
+        { context: 'Dans ma chambre, il y a une table noire et une petite chaise bleue.' },
+      ),
+      write(
+        2,
+        '用 une、bleu、chaise 重组成“一把蓝椅子”，调整词形。',
+        'une chaise bleue',
+        '把颜色放到名词后，bleu 变成 bleue。',
+        'produce',
+      ),
+    ],
+    output:
+      '观察身边两件物品。先用带颜色的名词词组介绍第一件，再用 être 描述另一件。用手指出每个形容词对应的名词。',
+    model: 'Il y a une jolie table noire. Les chaises sont blanches.',
+    homework: [
+      write(
+        1,
+        '听写整个名词词组。名词是 table。',
+        'des tables vertes',
+        'des 表示复数，名词、形容词都要带复数词尾。',
+        'recall',
+        { audio: 'Des tables vertes.' },
+      ),
+      write(
+        2,
+        '用 une、maison、blanc、joli 写“一幢漂亮的白房子”，注意顺序和配合。',
+        'une jolie maison blanche',
+        'jolie 在前，blanche 在后，两者都用阴性。',
+        'produce',
+      ),
+      write(
+        1,
+        '把 Le livre est rouge. 整句改为复数。',
+        'Les livres sont rouges',
+        '冠词、名词、动词、形容词四处都要变。',
+        'transfer',
+      ),
+      write(
+        2,
+        '把 un petit vélo noir 中的 vélo 换成 voiture，保留原来的两个修饰词并调整词形，写全词组。',
+        'une petite voiture noire',
+        'voiture 是阴性，前后形容词和冠词都要配合。',
+        'transfer',
+      ),
+    ],
+    summary: [
+      '先找中心名词，再判断性数。',
+      '颜色通常后置，joli 常前置。',
+      '留意 blanche 和 verte 的发音。',
+    ],
+  }),
+  lesson({
+    id: 'a1-05',
+    title: '规则 -er 动词',
+    fr: 'Les études et les goûts',
+    minutes: 35,
+    goal: '用现在时介绍自己的学习与爱好，根据主语写出容易混淆的同音词形。',
+    recap: '读出 vous êtes、vous avez。再试读 vous parlez，留意 vous 后面的第一个音会不会改变。',
+    points: [
+      {
+        title: '拆出词干，接人称词尾',
+        rule: '多数以 -er 结尾的动词属于第一组。以 parler 为例，去掉 -er 得到 parl-，按主语添加词尾。je、tu、il、ils 的动词形式经常同音，听写时要先确定主语。',
+        table: [
+          ['主语', '词尾', '现在时'],
+          ['je', '-e', 'parle'],
+          ['tu', '-es', 'parles'],
+          ['il / elle / on', '-e', 'parle'],
+          ['nous', '-ons', 'parlons'],
+          ['vous', '-ez', 'parlez'],
+          ['ils / elles', '-ent', 'parlent'],
+        ],
+        contrast:
+          'parler 和 parlez 都读 /paʁ.le/。原形可跟在表示喜好的动词后，变位形式 parlez 与 vous 搭配。',
+        mistake:
+          '动词第三人称复数词尾 -ent 不发音。aller 虽以 -er 结尾，却是不规则动词。étudier 的词干是 étudi-，写 nous étudions 时别漏掉 i。',
+        examples: [
+          ['Je parle français.', '我说法语。'],
+          ['Nous étudions le français.', '我们学法语。'],
+          ['Ils habitent ici.', '他们住在这里。'],
+        ],
+      },
+      {
+        title: 'aimer 后接名词或动词',
+        rule: '泛指喜爱的事物时，aimer 后通常用定冠词加名词。表达喜欢做某事时，后面直接接动词原形。同一个主语下，aimer 变位，第二个动词保留原形。',
+        table: [
+          ['喜好对象', '结构', '例句'],
+          ['事物', 'aimer + 名词词组', 'J’aime la musique.'],
+          ['活动', 'aimer + 原形', 'J’aime lire.'],
+        ],
+        contrast: 'J’écoute de la musique. 表示听音乐。J’aime la musique. 是对音乐这种事物的喜爱。',
+        mistake: 'je 在元音或哑音 h 前省音，写 j’aime、j’écoute、j’habite。避免写 J’aime écoute。',
+        examples: [
+          ['Tu aimes regarder des films ?', '你喜欢看电影吗？'],
+          ['J’aime écouter la radio.', '我喜欢听广播。'],
+        ],
+      },
+    ],
+    words: 'parler aimer regarder écouter habiter étudier musique anglais',
+    dialogue: [
+      ['Tu habites à Lyon ?', '你住在里昂吗？'],
+      ['Oui, j’étudie le français ici.', '是的，我在这里学法语。'],
+      ['Et tu aimes lire en français ?', '那你喜欢用法语阅读吗？'],
+      ['Oui, surtout les poèmes.', '喜欢，特别喜欢诗歌。'],
+    ],
+    readingTip:
+      '按 je parle、tu parles、ils parlent、nous parlons、vous parlez 的顺序朗读。前三个动词同音，后两个听得出词尾。',
+    practice: [
+      write(1, '用 parler 补全 Vous ___ anglais ? 只写动词。', 'parlez', 'vous 的词尾是 -ez。'),
+      choice(
+        2,
+        '听对话中的一句。说话人喜欢什么活动？',
+        ['读书', '看电影', '听广播'],
+        '听广播',
+        'écouter la radio 是听广播，écouter 在 aime 后保留原形。',
+        { audio: 'J’aime écouter la radio.' },
+      ),
+      choice(
+        1,
+        '读简介。谁住在巴黎？',
+        ['Lin', '朋友们', 'Lin 和朋友们'],
+        '朋友们',
+        'mes amis 是复数，habitent 跟它配合。',
+        { context: 'Je m’appelle Lin. J’habite à Lyon. Mes amis habitent à Paris.' },
+      ),
+      write(
+        2,
+        '用 je、aimer、la musique 写出“我喜欢音乐”。',
+        'J’aime la musique',
+        'je 省音，泛指的音乐用 la musique。',
+        'produce',
+      ),
+    ],
+    output:
+      '为法语读书会写三句话。介绍你住的地方、学习的科目和喜欢的活动，再把主语从 je 换成 nous 朗读一遍。',
+    model: 'J’habite à Paris. J’étudie le français. J’aime lire des poèmes.',
+    homework: [
+      write(
+        1,
+        '听写全句，主语是 elles。',
+        'Elles parlent anglais',
+        '听不到 -ent，要依据 elles 补出这个词尾。',
+        'recall',
+        { audio: 'Elles parlent anglais.' },
+      ),
+      write(
+        2,
+        '把 J’aime la radio. 改成“我喜欢听广播”，加入 écouter，保留其他成分。',
+        'J’aime écouter la radio',
+        'aime 是变位形式，écouter 保持原形。',
+        'produce',
+      ),
+      write(
+        1,
+        '用 étudier 写出“我们学法语”，以 Nous 开头，科目用 le français。',
+        'Nous étudions le français',
+        'étudi- 接 -ons，保留重音符号和 i。',
+        'transfer',
+      ),
+      write(
+        2,
+        '把 J’aime lire. 改成指代两位女生，使用 Elles 开头。',
+        'Elles aiment lire',
+        '只变 aimer，lire 仍用原形。',
+        'transfer',
+      ),
+    ],
+    summary: ['按主语写 -e、-es、-e、-ons、-ez、-ent。', '能给 aimer 接名词词组或动词原形。'],
+  }),
+  lesson({
+    id: 'a1-06',
+    title: '否定句',
+    fr: 'Dire non',
+    minutes: 35,
+    goal: '用 ne… pas 表达否定，区别“没有”和“不喜欢”的冠词选择。',
+    recap:
+      '写出 J’aime lire. 与 J’ai un livre.，划出各句已经按主语变位的动词，接下来要在它两边加词。',
+    points: [
+      {
+        title: '把变位动词夹在中间',
+        rule: '在简单现在时陈述句中，主语后写 ne，变位动词后写 pas。变位动词以元音或哑音 h 开始时，ne 省音为 n’。如果后面还有一个原形，pas 放在原形之前。',
+        table: [
+          ['肯定', '否定'],
+          ['Je travaille.', 'Je ne travaille pas.'],
+          ['J’habite ici.', 'Je n’habite pas ici.'],
+          ['J’aime lire.', 'Je n’aime pas lire.'],
+        ],
+        contrast: '日常对话常省略 ne。初学写作与正式表达建议保留完整的 ne… pas。',
+        mistake: '从 J’aime 变到 Je n’aime pas，je 后面现在是辅音 n，所以要恢复 e。别写 J’ne。',
+        examples: [
+          ['Je ne parle pas anglais.', '我不说英语。'],
+          ['Elle n’est pas ici.', '她不在这里。'],
+        ],
+      },
+      {
+        title: '否定后冠词何时改用 de',
+        rule: '指完全没有某物时，直接宾语前的不定冠词 un、une、des 或部分冠词 du、de la、de l’ 通常改为 de。后接元音或哑音 h 时写 d’。定冠词 le、la、les 则保持原样。',
+        table: [
+          ['本来有', '完全没有'],
+          ['un livre', 'pas de livre'],
+          ['du temps', 'pas de temps'],
+          ['de l’argent', 'pas d’argent'],
+        ],
+        contrast:
+          'Je n’ai pas de livre. 表示没有书。Je n’aime pas les livres. 表示不爱书，定冠词 les 留下。être 后的表语也常保留原冠词。',
+        mistake:
+          '不要把 Ce n’est pas un stylo. 改成 Ce n’est pas de stylo.。另外，在特意对比数量时还可说 Je n’ai pas un livre, mais deux.',
+        examples: [
+          ['Je n’ai pas le temps.', '我没时间。'],
+          ['Je n’ai pas d’argent.', '我没有钱。'],
+          ['Ce n’est pas une chaise.', '这不是椅子。'],
+        ],
+      },
+    ],
+    words: 'ne pas de temps argent travail lire travailler',
+    dialogue: [
+      ['Tu travailles ce soir ?', '你今晚工作吗？'],
+      ['Non, je ne travaille pas.', '不，我不工作。'],
+      ['Tu veux lire avec moi ?', '你想和我一起读书吗？'],
+      ['Oui, mais je n’ai pas de livre.', '想，可我没书。'],
+    ],
+    readingTip:
+      '读 Je n’aime pas lire. 时把 n’ 和 aime 连在一起。第二遍重读 pas，听否定语气的变化。',
+    practice: [
+      choice(
+        1,
+        '选出完整的书面否定句。',
+        ['Je n’aime lire pas.', 'Je n’aime pas lire.', 'Je ne aime pas lire.'],
+        'Je n’aime pas lire.',
+        'ne 在 aime 前省音，pas 紧跟变位动词。',
+      ),
+      choice(2, '说话人缺什么？', ['时间', '钱', '工作'], '钱', '听 d’argent，argent 表示钱。', {
+        audio: 'Aujourd’hui, je n’ai pas d’argent.',
+      }),
+      choice(
+        1,
+        '读留言。今晚对方做什么？',
+        ['工作', '阅读', '看电影'],
+        '阅读',
+        'ne travaille pas 否定工作，je lis 表示我阅读。',
+        { context: 'Ce soir, je ne travaille pas. Je lis à la maison.' },
+      ),
+      write(
+        2,
+        '把 J’ai un vélo. 改成完整的否定句，意思是我没有自行车。',
+        'Je n’ai pas de vélo',
+        'ai 前 ne 省音，完全没有时 un 变 de。',
+        'produce',
+      ),
+    ],
+    output:
+      '写两句婉拒邀约的话，分别说明你不喜欢某项活动、没有某样东西。检查第一句的定冠词和第二句的 de。',
+    model: 'Merci, mais je n’aime pas le cinéma. Et je n’ai pas d’argent.',
+    homework: [
+      write(
+        1,
+        '听写完整的书面否定句。主语是 elle。',
+        'Elle ne travaille pas',
+        'travaille 以前是 ne，以后是 pas。',
+        'recall',
+        { audio: 'Elle ne travaille pas.' },
+      ),
+      write(
+        2,
+        '把 J’ai de l’argent. 改为表示完全没有钱的否定句。',
+        'Je n’ai pas d’argent',
+        'de l’ 变为 de，遇到 argent 再省音。',
+        'produce',
+      ),
+      write(
+        1,
+        '把 Nous habitons ici. 改成完整的否定句。',
+        'Nous n’habitons pas ici',
+        'habiter 以哑音 h 开头，所以用 n’。',
+        'transfer',
+      ),
+      write(
+        2,
+        '把 Elle aime la musique. 改成完整的否定句。',
+        'Elle n’aime pas la musique',
+        '定冠词 la 不受否定影响，ne 在 aime 前省音。',
+        'transfer',
+      ),
+    ],
+    summary: ['先找变位动词，再加 ne… pas。', '完全没有时常用 de 或 d’，定冠词保留。'],
+  }),
+  lesson({
+    id: 'a1-07',
+    title: '日常提问',
+    fr: 'Poser des questions',
+    minutes: 35,
+    goal: '询问一门课的时间、地点、老师和内容，区分是非问句与需要具体信息的问句。',
+    recap: '先读 Tu parles français.，再保持词序，把句末语调抬高。试体会陈述和提问的差别。',
+    points: [
+      {
+        title: '是非问句与 est-ce que',
+        rule: '口语中可以保留陈述句语序，用升调发问。也可以在句首加 est-ce que，后面依旧按主语、动词的顺序排列。que 在元音或哑音 h 前要省音。',
+        table: [
+          ['形式', '例句'],
+          ['升调', 'Tu étudies ici ?'],
+          ['一般问句', 'Est-ce que tu étudies ici ?'],
+          ['省音', 'Est-ce qu’elle étudie ici ?'],
+        ],
+        contrast:
+          '较正式的 Parlez-vous français ? 使用主谓倒装。已有 est-ce que 时，后面不用再倒装。',
+        mistake: '注意 est-ce 中间的连字符，以及 qu’il、qu’elle 中的撇号。',
+        examples: [
+          ['Vous travaillez ici ?', '您在这里工作吗？'],
+          ['Est-ce qu’il parle anglais ?', '他会说英语吗？'],
+        ],
+      },
+      {
+        title: '用疑问词定位信息',
+        rule: '先想对方会用哪一类内容回答。询问地点、时间、方式或原因，可以把疑问词放在 est-ce que 前面。谁做动作时，qui 可以直接作主语。quel 修饰名词，跟名词的性数配合。',
+        table: [
+          ['要问的内容', '疑问词', '简短示例'],
+          ['地点、时间', 'où · quand', 'Où est le cours ?'],
+          ['方式、原因', 'comment · pourquoi', 'Pourquoi tu étudies ici ?'],
+          ['人', 'qui', 'Qui travaille ici ?'],
+          ['哪一个、什么', 'quel · quelle · quels · quelles', 'À quelle heure ?'],
+        ],
+        contrast:
+          'Quand ? 可以问哪一天，也可以问几点。À quelle heure ? 只要求具体钟点。où（哪里）和 ou（或者）只差一个重音符号。',
+        mistake: 'heure 是阴性，即使开头的 h 不发音，也要写 quelle heure。quel 和 quelle 同音。',
+        examples: [
+          ['Où est-ce que tu habites ?', '你住在哪里？'],
+          ['Quand est-ce que le cours commence ?', '课什么时候开始？'],
+        ],
+      },
+    ],
+    words: 'où quand comment pourquoi qui quel cours commencer',
+    dialogue: [
+      ['Est-ce que le cours commence à deux heures ?', '课程两点开始吗？'],
+      ['Non, à trois heures.', '不，三点。'],
+      ['Et où est le cours ?', '那在哪里上课？'],
+      ['Dans la salle bleue.', '在蓝色教室。'],
+    ],
+    readingTip:
+      '慢读 Est-ce que /ɛs.kə/，再读 Est-ce qu’elle /ɛs.kɛl/。注意 est 的 t 在这里无声。完整提问时别在 est 和 ce 之间停顿。',
+    practice: [
+      choice(
+        1,
+        '选出词序正确的问句。',
+        [
+          'Est-ce vous travaillez ?',
+          'Est-ce que travaillez-vous ?',
+          'Est-ce que vous travaillez ?',
+        ],
+        'Est-ce que vous travaillez ?',
+        'est-ce que 后保留陈述句语序。',
+      ),
+      choice(2, '听问题，选择对方需要的信息。', ['地点', '时间', '原因'], '地点', 'où 询问地点。', {
+        audio: 'Où est-ce que tu étudies ?',
+      }),
+      choice(
+        2,
+        '读海报。哪一项能回答 À quelle heure ?',
+        ['Salle verte', 'Trois heures', 'Luc Martin'],
+        'Trois heures',
+        '询问时刻，答案是三点。',
+        { context: 'Cours de français · Trois heures · Salle verte · Professeur : Luc Martin' },
+      ),
+      write(
+        1,
+        '把 Elle travaille ici. 改为以 Est-ce 开头的问句，写全句。',
+        'Est-ce qu’elle travaille ici ?',
+        'que 在 elle 前省音，后面不倒装。',
+        'produce',
+      ),
+    ],
+    output:
+      '你想旁听法语课。用 est-ce que 向老师确认能否旁听，再询问时间和地点。能到场可用 venir。',
+    model: 'Est-ce que je peux venir ? À quelle heure commence le cours ? Où est la salle ?',
+    homework: [
+      write(
+        2,
+        '听写完整的问句，主语是 tu。',
+        'Où est-ce que tu habites ?',
+        'où 带钝音符，est-ce 有连字符，tu 搭配 habites。',
+        'recall',
+        { audio: 'Où est-ce que tu habites ?' },
+      ),
+      write(
+        1,
+        '用 est-ce que 把 Vous aimez lire. 改成问句。',
+        'Est-ce que vous aimez lire ?',
+        'vous 前保留完整的 que。',
+        'produce',
+      ),
+      write(
+        2,
+        '询问几点钟。把 quel 变成正确形式补入 À ___ heure ? 只写一个词。',
+        'quelle',
+        'heure 属于阴性单数。',
+        'recall',
+      ),
+      write(
+        2,
+        '用 Quand est-ce que 开头，向一位朋友问“你什么时候工作？” 用 tu 和 travailler。',
+        'Quand est-ce que tu travailles ?',
+        '先写询问时间的 quand，最后用 tu 对应的动词形式。',
+        'transfer',
+      ),
+    ],
+    summary: [
+      '能用升调和 est-ce que 提问。',
+      '根据回答类型选择疑问词。',
+      '区分 où、ou 以及 quel、quelle。',
+    ],
+  }),
+  lesson({
+    id: 'a1-08',
+    title: '地点与 aller',
+    fr: 'Un rendez-vous en ville',
+    minutes: 35,
+    goal: '说清自己或朋友要去哪里，约定一次在城里的见面。',
+    recap:
+      '为 musée、bibliothèque、université、jardins 选定冠词。依次是 le、la、l’、les。留意今天它们遇到 à 之后的变化。',
+    points: [
+      {
+        title: '不规则动词 aller',
+        rule: '表示前往某地时，用主语加 aller 的变位形式，再接目的地。aller 虽然以 -er 结尾，却需要分组记忆。先配对读 je vais、tu vas，再读 nous allons、vous allez。',
+        table: [
+          ['单数', '复数'],
+          ['je vais', 'nous allons'],
+          ['tu vas', 'vous allez'],
+          ['il / elle / on va', 'ils / elles vont'],
+        ],
+        contrast:
+          'Je suis à Paris. 交代现在的位置。Je vais à Paris. 表示前往巴黎。口语提议同行时常用 On va… ?',
+        mistake: '别按 parler 推出 je alle。主语 on 即使指多人，动词也用 va。',
+        examples: [
+          ['Où allez-vous ?', '您去哪儿？'],
+          ['On va au musée ?', '我们去博物馆吗？'],
+          ['Elles vont à Lyon.', '她们去里昂。'],
+        ],
+      },
+      {
+        title: 'à 和定冠词的缩合',
+        rule: '去一般的城市常用 à 加城市名。去一个明确的场所时，à 遇到 le 要合成 au，遇到 les 要合成 aux。la 和 l’ 不缩合。先看元音与省音，再判断是否缩合。',
+        table: [
+          ['原来的词组', '目的地'],
+          ['le cinéma', 'au cinéma'],
+          ['la bibliothèque', 'à la bibliothèque'],
+          ['l’université', 'à l’université'],
+          ['les jardins', 'aux jardins'],
+        ],
+        contrast:
+          'hôtel 是阳性，但前面用 l’。因此说 à l’hôtel。au 和 aux 都读 /o/，复数 aux 在元音前常联诵出 /z/。',
+        mistake: '不要写 à le musée 或 à les jardins。地点前的 à 要带钝音符。',
+        examples: [
+          ['Nous allons au cinéma.', '我们去电影院。'],
+          ['Je vais à la bibliothèque.', '我去图书馆。'],
+          ['Tu vas à l’université ?', '你去大学吗？'],
+        ],
+      },
+    ],
+    words: 'aller à bibliothèque université musée cinéma jardin avec',
+    dialogue: [
+      ['Où est-ce qu’on va cet après-midi ?', '今天下午我们去哪儿？'],
+      ['Au musée, avec Lin ?', '跟林一起去博物馆怎么样？'],
+      ['D’accord. À quelle heure ?', '好呀。几点？'],
+      ['À trois heures, devant le musée.', '三点，在博物馆门口。'],
+    ],
+    readingTip:
+      '连读 nous allons /nu.za.lɔ̃/、vous allez /vu.za.le/，再加入地点。读 au musée /o.my.ze/ 时别把 au 拆开。',
+    practice: [
+      choice(
+        1,
+        '主语是 on，怎么补全 On ___ à Paris ?',
+        ['allons', 'vont', 'va'],
+        'va',
+        'on 按第三人称单数变位。',
+      ),
+      choice(
+        2,
+        '听句子。对方要去哪儿？',
+        ['电影院', '图书馆', '博物馆'],
+        '电影院',
+        'cinéma 是阳性，à 和 le 合成 au。',
+        { audio: 'Ce soir, je vais au cinéma avec Luc.' },
+      ),
+      choice(
+        1,
+        '读短信。谁去里昂？',
+        ['Lin 一个人', '写短信的人和 Lin', '朋友们'],
+        '朋友们',
+        'ils 指前句中的 mes amis，vont 表示他们去。',
+        { context: 'Avec Lin, je vais à Paris. Mes amis ? Ils vont à Lyon.' },
+      ),
+      write(
+        2,
+        '写“去大学”的地点部分。Je vais ___. 只填介词、冠词和 université。',
+        'à l’université',
+        'université 以元音开头，la 先省音，à 单独保留。',
+        'produce',
+      ),
+    ],
+    output:
+      '向一位同学提议周末去博物馆，约好时间和见面地点。再把目的地改成图书馆，检查两处地点表达。',
+    model: 'On va au musée samedi ? Rendez-vous à trois heures devant le musée.',
+    homework: [
+      write(
+        1,
+        '听写全句，主语为 nous。',
+        'Nous allons à Paris',
+        'nous 与 allons 联诵，城市 Paris 前通常直接用 à。',
+        'recall',
+        { audio: 'Nous allons à Paris.' },
+      ),
+      write(
+        2,
+        '用 aller 和 le musée 写出“我去博物馆”。',
+        'Je vais au musée',
+        'je 搭配 vais，à 与 le 必须缩合。',
+        'produce',
+      ),
+      write(
+        1,
+        '把 Tu vas à Lyon. 改为对多人说，使用 Vous，写完整句子。',
+        'Vous allez à Lyon',
+        'vous 对应 allez。',
+        'transfer',
+      ),
+      write(
+        2,
+        '把 Je vais au cinéma. 的目的地换成 la bibliothèque，写全句。',
+        'Je vais à la bibliothèque',
+        '与 la 搭配时，à 不缩合。',
+        'transfer',
+      ),
+    ],
+    summary: [
+      '对照主语背出 aller 的六种形式。',
+      '区分 au、aux、à la、à l’。',
+      '用地点和时间商量见面。',
+    ],
+  }),
+]
