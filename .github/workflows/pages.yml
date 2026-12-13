@@ -23,10 +23,20 @@ jobs:
       - run: npm test
       - run: npx playwright install --with-deps chromium
       - run: PW_CLOUD_TEST=1 npm run e2e
-      - run: npm run build
+      - name: Build the app with optional public Supabase settings
         env:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          # Only the official site defaults to this project. Never use privileged keys.
+          if [[ -z "$VITE_SUPABASE_URL" && -z "$VITE_SUPABASE_PUBLISHABLE_KEY" && "$GITHUB_REPOSITORY" == "Althussers/atelier-francais" && "$GITHUB_REF" == "refs/heads/main" ]]; then
+            export VITE_SUPABASE_URL='https://tcyhjthxaupgqqhjfasv.supabase.co'
+            export VITE_SUPABASE_PUBLISHABLE_KEY='sb_publishable_w_zaKsr03ERhVquajgd62w_4bmdxfqp'
+          fi
+          if [[ -n "$VITE_SUPABASE_URL" || -n "$VITE_SUPABASE_PUBLISHABLE_KEY" ]]; then
+            [[ "$VITE_SUPABASE_URL" == https://* && -n "$VITE_SUPABASE_PUBLISHABLE_KEY" ]] || { echo 'Set both Supabase public variables together'; exit 1; }
+          fi
+          npm run build
       - name: Verify the production app under a repository subpath
         run: |
           npm run preview -- --host 127.0.0.1 --base /atelier/ --port 4173 --strictPort &
